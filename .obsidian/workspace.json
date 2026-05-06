@@ -1,0 +1,215 @@
+{
+  "main": {
+    "id": "01d8eb4dcaefd91e",
+    "type": "split",
+    "children": [
+      {
+        "id": "89a024919d29ab48",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d42d36d9ed2ee414",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "authors/David Silver.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "David Silver"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c04b78b02e38e6dd",
+    "type": "split",
+    "children": [
+      {
+        "id": "58450a0a2519f503",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4f16137e3deb7c5f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "069471f292e0d288",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:synthesis",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "3d3a259bacc8302a",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 506.5
+  },
+  "right": {
+    "id": "41eb6450666597f9",
+    "type": "split",
+    "children": [
+      {
+        "id": "b5a5a2286e2cdd40",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "119b463c429b31fe",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "concepts/precision-exploration-conflict.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "precision-exploration-conflict 的反向链接列表"
+            }
+          },
+          {
+            "id": "7d41335da96ca71a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "concepts/precision-exploration-conflict.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "precision-exploration-conflict 的出链列表"
+            }
+          },
+          {
+            "id": "9f5d2188488e9a45",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "2fa2a9c29928a072",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "83626b7deeda59a6",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "concepts/precision-exploration-conflict.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "precision-exploration-conflict 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "d42d36d9ed2ee414",
+  "lastOpenFiles": [
+    "Graph of Verification.md",
+    "authors/David Silver.md",
+    "concepts/precision-exploration-conflict.md",
+    "concepts/tool-augmented verifier.md",
+    "_log.md",
+    "papers/Welcome to the Era of Experience.md",
+    "papers/AlphaProof Olympiad Formal Math RL.md",
+    "topics/self-distillation.md",
+    "topics/robust-reasoning-edu.md",
+    "topics/verifier-design.md",
+    "_index.md",
+    "_hot-cache.md",
+    "analysis/Evaluation Landscape for Robust Reasoning Grading.md",
+    "analysis/Robust Reasoning for Education Grading.md",
+    "analysis/Project Milestones and Team Plan.md",
+    "analysis/self-distillation-code-gen.md",
+    "analysis/ssd-vs-intuitor-comparison.md",
+    "analysis/Verifier Design for LLM Optimization 2026.md",
+    "concepts/generation-verification gap.md",
+    "analysis/Math Proof Verifier Rubrics 2026.md",
+    "papers/MathCog Cognitive Skill Diagnosis.md",
+    "papers/ThinkPRM Process Reward Models That Think.md",
+    "concepts/process reward model.md",
+    "papers/Embarrassingly Simple Self-Distillation Improves Code Generation.md",
+    "papers/Alternating RL Rubric-Based Reward Modeling.md",
+    "concepts/_index.md"
+  ]
+}
